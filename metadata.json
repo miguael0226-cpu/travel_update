@@ -1,0 +1,7 @@
+{
+  "name": "WanderGenius - AI Travel Planner",
+  "description": "A sophisticated AI-powered travel itinerary planner featuring interactive maps, timelines, and personalized recommendations.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
